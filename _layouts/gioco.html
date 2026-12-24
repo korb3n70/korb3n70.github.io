@@ -66,6 +66,7 @@ layout: page
             | append: page.cartella
             | append: '/'
             | append: d.file %}
+        {% if d.url %}{% assign url = d.url %}{% endif %}
         <div class="gioco-versione">
           <div class="gioco-versione-testo">
             <b>{{ d.nome }}</b>
